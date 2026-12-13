@@ -5,7 +5,7 @@
 **A standalone, frosted-dark Windows desktop utility built in Rust to recover a Discord account after a token-logger spam wave.**
 
 [![Language: Rust](https://img.shields.io/badge/Rust-1.75%2B-orange?style=for-the-badge&logo=rust)](https://www.rust-lang.org/)
-[![Platform: Windows](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=for-the-badge&logo=windows)](https://github.com/kyleabruzzo/discord-ignore-cleanup)
+[![Platform: Windows](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=for-the-badge&logo=windows)](https://github.com/kyleabruzzo/discord-scam-cleanup)
 [![UI: eframe / egui](https://img.shields.io/badge/UI-eframe%20%2F%20egui-2b2d42?style=for-the-badge)](https://github.com/emilk/egui)
 [![Privacy: 100% Local](https://img.shields.io/badge/Token%20Handling-100%25%20Local-30D158?style=for-the-badge)](#privacy--local-auto-token-detection)
 [![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey?style=for-the-badge)](LICENSE)
@@ -20,7 +20,7 @@
 
 ## Overview
 
-When a token logger compromises a Discord account, it typically blasts scam links or images across your DM contacts and **ignores** recipients so the outgoing messages and replies stay hidden from your inbox.
+When a token logger compromises a Discord account, it typically blasts **MrBeast / Vyro / crypto / casino promo** scam links or images across your DM contacts and **ignores** recipients so the outgoing messages and replies stay hidden from your inbox.
 
 **Discord Ignore & Spam Cleanup** lets you:
 1. **Automatically detect** your local Discord token on your machine (or paste one manually).
@@ -149,7 +149,7 @@ sequenceDiagram
 
 ## Quick Start
 
-1. Download `discord-ignore-cleanup.exe` from the [Releases](https://github.com/kyleabruzzo/discord-ignore-cleanup/releases/latest) page (or build from source below).
+1. Download `discord-ignore-cleanup.exe` from the [Releases](https://github.com/kyleabruzzo/discord-scam-cleanup/releases/latest) page (or build from source below).
 2. Double-click `discord-ignore-cleanup.exe` — your local Discord token is automatically detected and filled (or click **Auto-Fill** / paste a token manually).
 3. Click **Connect** to authenticate your account.
 4. Configure scan options (`Hours`, `Delay ms`, `Limit`, `Keywords`, `All my msgs`, `Attachments`, `Only ignored`) and click **Scan**.
